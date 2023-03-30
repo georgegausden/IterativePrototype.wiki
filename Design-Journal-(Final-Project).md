@@ -13,4 +13,4 @@ The idea of using sound is good, although it would be better if there were UI cu
 
 # Iteration 2 Hypothesis
 
-In this iteration, I added some more controls to prevent the user from flying into the sun (when the player gets too close to it, they are pushed back with a force normal and opposite to the direction they were moving in). I also added a new. 
+In this iteration, I added some more controls to prevent the user from flying into the sun (when the player gets too close to it, they are pushed back with a force normal and opposite to the direction they were moving in). I experimented a lot with trying to give more cues to the player (warning them with an audio cue/visual cue if they got too close to an object that might be dangerous), but ultimately I couldn't pick when to use it, so it doesn't appear in the game necessarily (although the code is there). I settled on the idea that there should only be one camera when the player is in the solar system (since having two might be confusing more than anything).  
