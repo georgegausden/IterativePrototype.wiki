@@ -17,9 +17,11 @@ The idea of using sound is good, although it would be better if there were UI cu
 
 ## Hypothesis for prototype 2
 
-In this iteration, I added some more controls to prevent the user from flying into the sun (when the player gets too close to it, they are pushed back with a force normal and opposite to the direction they were moving in). I experimented a lot with trying to give more cues to the player (warning them with an audio cue/visual cue if they got too close to an object that might be dangerous), but ultimately I couldn't pick when to use it, so it doesn't appear in the game necessarily (although the code is there). I settled on the idea that there should only be one camera when the player is in the solar system (since having two might be confusing more than anything). I'm interested to see if the play testers have any suggestions in terms of what I could add to make the game more interesting.
+In this iteration, I wanted to ask the following questions for the playtesters: "how does it feel to be prevented from doing certain movements in a game? Do you feel that having restrictions in a game pushes you to focus on other aspects of the game?" (since the playtesters will be prevented from getting too close to the Sun). I'm interested to see what the users think of implementing "soft" boundaries on where they can go in the game as a way to give the impression of a limitless universe feel while also at the same time (for the sake of making a detailed game, prevent users from exploring areas that are not necessarily finished).
 
 ## Reflections on results of playtest
+
+Overall, the playtesters 
 
 ## What did you learn? If you were to continue working on the prototype, what changes would you make?
 
