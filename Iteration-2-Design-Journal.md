@@ -1,12 +1,5 @@
 # Iteration 2 
 
-For each prototype, on the day that the prototype is due the design journal must include:
-
-Thought process for how previous playtest results inform the additions and changes made to the project
-Design hypothesis
-A question that will be answered through playtesting and that you do not know the answer to in advance! The prototype should be built for this purpose.
-For the week after the playtest, the design journal must also include:
-
 ## Notes from previous week's playtest
 
 "Overall, the play testers found the mouse sensitivity good for the spaceship controller. Some of them felt as though it was a bit slow at times or that it would interesting if it was possible to move left and right with the spaceship using the left and right arrow or the "a" and "d" keys rather than having to orient the spaceship with the mouse.
