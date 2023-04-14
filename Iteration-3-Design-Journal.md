@@ -10,8 +10,9 @@ In this prototype, I want to see if having a "fuel left" variable that's display
 
 ## Reflections on results of playtest
 
+Overall, the playtesters said that adding pressure to the gameplay experience in the form of a "fuel left" variable and an "oxygen left" variable could be an exciting new dimension for the game. However, some playtesters were hesitant about adding too much pressure and said that it might be more interesting to explore the game at their own pace. Some said that it would be nice to be able to choose at the beginning of the game (depending on the level of difficulty) whether there should be pressure applied to the players or whether they could just be free to explore without worrying about resources. One of them suggested that I should try testing different levels of pressure, rewards, and consequences to find the right balance for the gameplay experience. Some playtesters also suggested the addition of tutorials or difficulty settings to help players manage their resources effectively. 
 
  
-
 ## What did you learn? If you were to continue working on the prototype, what changes would you make?
 
+I think if I were to continue working on this prototype, I would try to add rewards to the gameplay alongside the pressures applied. Building tension or stress is good usually if there is some type of reward at the end of the day. Rewards could be visual (for example there could be a satisfying colour or animation that happens when the user reloads their fuel or gets more oxygen on a planet). I could also use sound effects. Another idea could be that as the user progresses in the game, and collects fuel or oxygen, they can upgrade their spaceship or character (levelling up). I could see that being satisfying for the player. 
